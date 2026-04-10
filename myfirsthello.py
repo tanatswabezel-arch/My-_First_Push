@@ -1,0 +1,1 @@
+print("welcome to thesoftware 2026 class")
